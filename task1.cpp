@@ -1,7 +1,8 @@
 #include <iostream>
 
+const int arr[10] = {5, -3, 7, 0, 2, -8, 4, 9, -1, 6};
+
 int main() {
-    int arr[10] = {5, -3, 7, 0, 2, -8, 4, 9, -1, 6};
     int p;
     int minVal = arr[0];
 
@@ -12,9 +13,9 @@ int main() {
     printf("\n\nВведите пожалуйста p: ");
     scanf("%d", &p);
 
-    if (p >= 1 && p <= 10) {
+    if (p >= 1 && p <= 10) { /*Проверка вводимого p*/
         for (int i = 0; i < p; i++) {
-            if (arr[i] < minVal) minVal = arr[i];
+            if (arr[i] < minVal) minVal = arr[i]; /*Поиск минимального значения*/
         }
     
         printf("\n\nМинимальный из элементов массива равен: %d\n", minVal);
