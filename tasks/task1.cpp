@@ -1,8 +1,12 @@
 #include <iostream>
 
+#include "../utils/print-arr.h"
+
 const int arr[10] = {5, -3, 7, 0, 2, -8, 4, 9, -1, 6};
 
 int main() {
+    int arrLength = sizeof(arr) / sizeof(arr[0]);
+
     int p;
     int minVal = arr[0];
 
@@ -10,7 +14,9 @@ int main() {
     printf("\nИсполнитель: Новиков Д. А.");
     printf("\nВариант: №14");
 
-    printf("\n\nВведите пожалуйста p: ");
+    printArray(arr, arrLength);
+
+    printf("\nВведите пожалуйста p: ");
     scanf("%d", &p);
 
     if (p >= 1 && p <= 10) { /*Проверка вводимого p*/
